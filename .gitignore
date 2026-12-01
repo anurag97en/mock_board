@@ -1,0 +1,7 @@
+node_modules
+dist
+dist-single
+# API keys for running locally
+.env
+.env.local
+.env.*.local
